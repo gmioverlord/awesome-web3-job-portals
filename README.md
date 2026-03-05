@@ -93,3 +93,4 @@ This is a list of web3 job portals
 <a href="">
     <img src="https://komarev.com/ghpvc/?username=awesome-web3-job-portals">
 </a>
+| [GMI Jobs](https://gmijobs.com) | Crypto-native Web3 job board with AI enrichment, 200+ companies |
